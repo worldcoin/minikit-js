@@ -10,3 +10,4 @@ node_modules/**
 packages/core/package.json 
 .github/**
 packages/create-mini-app/dist/index.js
+/catalog-info.yaml
